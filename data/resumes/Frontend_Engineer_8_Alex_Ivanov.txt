@@ -1,0 +1,18 @@
+Alex Ivanov
+Web Developer
+Email: alex.ivanov@example.com | Phone: (555) 555-5728
+
+SUMMARY
+2+ years of experience in frontend engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Prototyping, SQL, C#, Vue.js, Java, Adobe XD, Git, GraphQL, SQLite
+
+EXPERIENCE
+UI Developer, Riverstone Labs (2022-Present)
+  - Conducted usability testing and iterated on Adobe XD-based prototypes
+  - Built responsive user interfaces with C#, improving page load speed by 99%
+  - Refactored legacy components into reusable SQL modules
+
+EDUCATION
+Master of Science in Data Science, National University, 2020

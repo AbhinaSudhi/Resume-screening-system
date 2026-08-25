@@ -1,0 +1,22 @@
+Fatima Patel
+Associate Product Manager
+Email: fatima.patel@example.com | Phone: (555) 555-1472
+
+SUMMARY
+Results-driven Associate Product Manager with 3 years of experience delivering impactful projects.
+
+SKILLS
+PMP, Leadership, Marketing, Problem Solving, Roadmapping, Sales, Data Visualization, XGBoost, Django
+
+EXPERIENCE
+Senior Product Manager, Lumen Digital (2021-Present)
+  - Defined product roadmap and prioritized features using Sales methodology
+  - Led cross-functional teams through Roadmapping ceremonies to ship features on time
+  - Partnered with engineering and design using Problem Solving to launch 10 product releases
+Senior Product Manager, Vertex Cloud (2022-Present)
+  - Partnered with engineering and design using PMP to launch 15 product releases
+  - Conducted market research and Marketing to inform product strategy
+  - Led cross-functional teams through Leadership ceremonies to ship features on time
+
+EDUCATION
+Master of Science in Computer Science, City College, 2021

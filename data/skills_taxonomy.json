@@ -1,0 +1,45 @@
+{
+  "programming_languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C++", "C#", "C", "Go", "Rust",
+    "Ruby", "PHP", "Swift", "Kotlin", "R", "MATLAB", "Scala", "Perl", "SQL", "Bash"
+  ],
+  "web_frameworks": [
+    "React", "Angular", "Vue.js", "Node.js", "Express.js", "Django", "Flask",
+    "FastAPI", "Spring Boot", "ASP.NET", "Ruby on Rails", "Next.js", "jQuery"
+  ],
+  "data_ml": [
+    "Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision",
+    "TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Pandas", "NumPy", "OpenCV",
+    "Data Analysis", "Data Visualization", "Statistics", "A/B Testing",
+    "Feature Engineering", "Neural Networks", "XGBoost", "NLTK", "spaCy",
+    "Tableau", "Power BI", "Data Mining", "Predictive Modeling"
+  ],
+  "databases": [
+    "MySQL", "PostgreSQL", "MongoDB", "Redis", "SQLite", "Oracle", "Cassandra",
+    "DynamoDB", "Elasticsearch", "MariaDB", "Microsoft SQL Server", "Firebase"
+  ],
+  "cloud_devops": [
+    "AWS", "Azure", "Google Cloud Platform", "Docker", "Kubernetes", "Jenkins",
+    "CI/CD", "Terraform", "Ansible", "Git", "GitHub Actions", "Linux",
+    "Microservices", "REST API", "GraphQL", "Nginx", "Serverless"
+  ],
+  "project_management": [
+    "Agile", "Scrum", "Kanban", "JIRA", "Project Management", "Product Management",
+    "Stakeholder Management", "Risk Management", "Budgeting", "Roadmapping",
+    "PMP", "Six Sigma"
+  ],
+  "design": [
+    "Figma", "Adobe Photoshop", "Adobe Illustrator", "UI/UX Design", "Sketch",
+    "Wireframing", "Prototyping", "User Research", "Adobe XD"
+  ],
+  "business_soft_skills": [
+    "Communication", "Leadership", "Teamwork", "Problem Solving", "Critical Thinking",
+    "Time Management", "Negotiation", "Public Speaking", "Customer Service",
+    "Sales", "Marketing", "Financial Analysis", "Accounting", "Excel",
+    "PowerPoint", "Business Development", "Strategic Planning"
+  ],
+  "certifications_degrees": [
+    "AWS Certified", "PMP Certified", "Scrum Master", "CFA", "CPA", "MBA",
+    "Bachelor's Degree", "Master's Degree", "PhD"
+  ]
+}

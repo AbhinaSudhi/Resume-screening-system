@@ -1,0 +1,26 @@
+Wei Smith
+Product Manager
+Email: wei.smith@example.com | Phone: (555) 555-2747
+
+SUMMARY
+Results-driven Product Manager with 7 years of experience delivering impactful projects.
+
+SKILLS
+PMP, Excel, Scrum, Roadmapping, Six Sigma, Accounting, Statistics, TensorFlow, Adobe Illustrator
+
+EXPERIENCE
+Associate Product Manager, Meridian Software (2017-Present)
+  - Defined product roadmap and prioritized features using Six Sigma methodology
+  - Conducted market research and Excel to inform product strategy
+  - Led cross-functional teams through Six Sigma ceremonies to ship features on time
+Product Owner, Vertex Cloud (2019-Present)
+  - Conducted market research and Accounting to inform product strategy
+  - Led cross-functional teams through Roadmapping ceremonies to ship features on time
+  - Partnered with engineering and design using Accounting to launch 30 product releases
+Product Manager, Meridian Software (2021-Present)
+  - Partnered with engineering and design using Accounting to launch 25 product releases
+  - Led cross-functional teams through Accounting ceremonies to ship features on time
+  - Conducted market research and Roadmapping to inform product strategy
+
+EDUCATION
+Master of Science in Data Science, City College, 2016

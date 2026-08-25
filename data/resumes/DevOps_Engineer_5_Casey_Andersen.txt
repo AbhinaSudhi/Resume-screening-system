@@ -1,0 +1,26 @@
+Casey Andersen
+DevOps Engineer
+Email: casey.andersen@example.com | Phone: (555) 555-7566
+
+SUMMARY
+9+ years of experience in devops engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Bash, C++, Terraform, Ruby, C#, PHP, Microsoft SQL Server, Cassandra
+
+EXPERIENCE
+Cloud Engineer, Nova Systems (2015-Present)
+  - Implemented infrastructure-as-code practices using C#
+  - Managed containerized workloads on C++, improving system uptime to 15.9%
+  - Automated deployment pipelines using PHP, cutting release time by 25%
+DevOps Engineer, Vertex Cloud (2018-Present)
+  - Implemented infrastructure-as-code practices using Bash
+  - Monitored production systems and resolved incidents using Terraform-based tooling
+  - Managed containerized workloads on C++, improving system uptime to 99.9%
+DevOps Engineer, Northbeam Inc. (2021-Present)
+  - Implemented infrastructure-as-code practices using Terraform
+  - Automated deployment pipelines using Terraform, cutting release time by 20%
+  - Monitored production systems and resolved incidents using Terraform-based tooling
+
+EDUCATION
+Master of Science in Data Science, Metropolitan University, 2013

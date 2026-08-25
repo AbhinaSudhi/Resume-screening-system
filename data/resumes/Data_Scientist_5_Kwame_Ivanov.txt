@@ -1,0 +1,22 @@
+Kwame Ivanov
+Junior Data Scientist
+Email: kwame.ivanov@example.com | Phone: (555) 555-8744
+
+SUMMARY
+Results-driven Junior Data Scientist with 5 years of experience delivering impactful projects.
+
+SKILLS
+PHP, Data Visualization, spaCy, Java, Predictive Modeling, C++, Serverless, Kubernetes
+
+EXPERIENCE
+Junior Data Scientist, Vertex Cloud (2019-Present)
+  - Built and deployed Predictive Modeling models to improve prediction accuracy by 30%
+  - Analyzed large datasets using Data Visualization to uncover actionable business insights
+  - Presented findings from Data Visualization-based analysis to senior stakeholders
+Data Scientist, BrightPath Analytics (2021-Present)
+  - Analyzed large datasets using spaCy to uncover actionable business insights
+  - Built and deployed Predictive Modeling models to improve prediction accuracy by 15%
+  - Collaborated with cross-functional teams to integrate spaCy pipelines into production
+
+EDUCATION
+Master of Science in Data Science, Metropolitan University, 2019

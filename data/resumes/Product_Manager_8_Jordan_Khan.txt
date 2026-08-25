@@ -1,0 +1,26 @@
+Jordan Khan
+Product Owner
+Email: jordan.khan@example.com | Phone: (555) 555-7242
+
+SUMMARY
+Product Owner with a track record of 7 years solving complex problems across fast-paced teams.
+
+SKILLS
+Scrum, Negotiation, Six Sigma, Financial Analysis, Project Management, Kanban, NumPy, OpenCV
+
+EXPERIENCE
+Associate Product Manager, Meridian Software (2017-Present)
+  - Led cross-functional teams through Project Management ceremonies to ship features on time
+  - Conducted market research and Six Sigma to inform product strategy
+  - Partnered with engineering and design using Negotiation to launch 20 product releases
+Senior Product Manager, Pixel Forge (2019-Present)
+  - Conducted market research and Scrum to inform product strategy
+  - Defined product roadmap and prioritized features using Negotiation methodology
+  - Led cross-functional teams through Kanban ceremonies to ship features on time
+Senior Product Manager, Northbeam Inc. (2021-Present)
+  - Defined product roadmap and prioritized features using Six Sigma methodology
+  - Led cross-functional teams through Scrum ceremonies to ship features on time
+  - Partnered with engineering and design using Six Sigma to launch 40 product releases
+
+EDUCATION
+Master of Science in Computer Science, National University, 2015

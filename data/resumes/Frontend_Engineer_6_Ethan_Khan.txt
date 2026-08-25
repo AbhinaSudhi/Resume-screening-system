@@ -1,0 +1,18 @@
+Ethan Khan
+UI Developer
+Email: ethan.khan@example.com | Phone: (555) 555-5978
+
+SUMMARY
+UI Developer with a track record of 1 years solving complex problems across fast-paced teams.
+
+SKILLS
+Adobe XD, Bash, Flask, React, Sketch, C#, Nginx, Serverless
+
+EXPERIENCE
+Frontend Engineer, Meridian Software (2023-Present)
+  - Refactored legacy components into reusable Adobe XD modules
+  - Collaborated with designers to implement pixel-perfect layouts using React
+  - Built responsive user interfaces with Sketch, improving page load speed by 40%
+
+EDUCATION
+Bachelor of Science in Computer Science, Tech Institute of Technology, 2023

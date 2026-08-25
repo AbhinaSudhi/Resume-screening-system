@@ -1,0 +1,22 @@
+Taylor Rossi
+Infrastructure Engineer
+Email: taylor.rossi@example.com | Phone: (555) 555-6724
+
+SUMMARY
+4+ years of experience in devops engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Rust, Ruby, Java, Terraform, Bash, AWS, Oracle, MongoDB
+
+EXPERIENCE
+Infrastructure Engineer, Riverstone Labs (2020-Present)
+  - Implemented infrastructure-as-code practices using Rust
+  - Automated deployment pipelines using Terraform, cutting release time by 30%
+  - Managed containerized workloads on Terraform, improving system uptime to 30.9%
+Infrastructure Engineer, BrightPath Analytics (2022-Present)
+  - Implemented infrastructure-as-code practices using Ruby
+  - Monitored production systems and resolved incidents using Ruby-based tooling
+  - Managed containerized workloads on Bash, improving system uptime to 40.9%
+
+EDUCATION
+Bachelor of Science in Information Technology, Metropolitan University, 2020

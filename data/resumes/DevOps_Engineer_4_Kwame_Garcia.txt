@@ -1,0 +1,22 @@
+Kwame Garcia
+DevOps Engineer
+Email: kwame.garcia@example.com | Phone: (555) 555-7105
+
+SUMMARY
+3+ years of experience in devops engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Ansible, Python, TypeScript, Go, Java, GraphQL, Elasticsearch, MariaDB
+
+EXPERIENCE
+Site Reliability Engineer, BrightPath Analytics (2021-Present)
+  - Monitored production systems and resolved incidents using Go-based tooling
+  - Managed containerized workloads on Go, improving system uptime to 25.9%
+  - Automated deployment pipelines using Go, cutting release time by 40%
+Cloud Engineer, BrightPath Analytics (2022-Present)
+  - Monitored production systems and resolved incidents using TypeScript-based tooling
+  - Managed containerized workloads on GraphQL, improving system uptime to 25.9%
+  - Implemented infrastructure-as-code practices using Ansible
+
+EDUCATION
+Bachelor of Science in Computer Science, City College, 2021

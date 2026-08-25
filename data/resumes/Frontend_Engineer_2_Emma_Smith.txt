@@ -1,0 +1,22 @@
+Emma Smith
+Web Developer
+Email: emma.smith@example.com | Phone: (555) 555-2124
+
+SUMMARY
+Web Developer with a track record of 4 years solving complex problems across fast-paced teams.
+
+SKILLS
+Rust, Kotlin, Ruby on Rails, Perl, Spring Boot, Adobe Illustrator, AWS, Microservices
+
+EXPERIENCE
+Frontend Engineer, Nova Systems (2020-Present)
+  - Conducted usability testing and iterated on Kotlin-based prototypes
+  - Built responsive user interfaces with Ruby on Rails, improving page load speed by 25%
+  - Collaborated with designers to implement pixel-perfect layouts using Ruby on Rails
+Senior Frontend Developer, Pixel Forge (2022-Present)
+  - Refactored legacy components into reusable Perl modules
+  - Collaborated with designers to implement pixel-perfect layouts using Rust
+  - Conducted usability testing and iterated on Rust-based prototypes
+
+EDUCATION
+Bachelor of Science in Computer Science, National University, 2020

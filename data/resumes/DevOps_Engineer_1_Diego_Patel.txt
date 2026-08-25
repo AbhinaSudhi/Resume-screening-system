@@ -1,0 +1,26 @@
+Diego Patel
+Site Reliability Engineer
+Email: diego.patel@example.com | Phone: (555) 555-6876
+
+SUMMARY
+Results-driven Site Reliability Engineer with 9 years of experience delivering impactful projects.
+
+SKILLS
+R, Azure, TypeScript, GraphQL, Kubernetes, Perl, DynamoDB, SQLite
+
+EXPERIENCE
+Site Reliability Engineer, BrightPath Analytics (2015-Present)
+  - Automated deployment pipelines using GraphQL, cutting release time by 10%
+  - Monitored production systems and resolved incidents using R-based tooling
+  - Managed containerized workloads on Kubernetes, improving system uptime to 15.9%
+Infrastructure Engineer, Northbeam Inc. (2018-Present)
+  - Implemented infrastructure-as-code practices using Kubernetes
+  - Monitored production systems and resolved incidents using Perl-based tooling
+  - Managed containerized workloads on GraphQL, improving system uptime to 40.9%
+Infrastructure Engineer, BrightPath Analytics (2021-Present)
+  - Monitored production systems and resolved incidents using Perl-based tooling
+  - Managed containerized workloads on Azure, improving system uptime to 25.9%
+  - Automated deployment pipelines using GraphQL, cutting release time by 15%
+
+EDUCATION
+Bachelor of Science in Computer Science, National University, 2013

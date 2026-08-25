@@ -1,0 +1,22 @@
+Taylor Garcia
+UI Developer
+Email: taylor.garcia@example.com | Phone: (555) 555-5471
+
+SUMMARY
+UI Developer with a track record of 5 years solving complex problems across fast-paced teams.
+
+SKILLS
+Java, Swift, ASP.NET, Python, Express.js, R, REST API, GitHub Actions
+
+EXPERIENCE
+Frontend Engineer, Northbeam Inc. (2019-Present)
+  - Collaborated with designers to implement pixel-perfect layouts using Express.js
+  - Conducted usability testing and iterated on Java-based prototypes
+  - Refactored legacy components into reusable Express.js modules
+Frontend Engineer, Pixel Forge (2021-Present)
+  - Refactored legacy components into reusable Python modules
+  - Collaborated with designers to implement pixel-perfect layouts using R
+  - Conducted usability testing and iterated on Express.js-based prototypes
+
+EDUCATION
+Master of Science in Data Science, City College, 2019

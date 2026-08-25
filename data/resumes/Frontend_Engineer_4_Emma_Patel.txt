@@ -1,0 +1,26 @@
+Emma Patel
+Web Developer
+Email: emma.patel@example.com | Phone: (555) 555-4937
+
+SUMMARY
+Web Developer with a track record of 9 years solving complex problems across fast-paced teams.
+
+SKILLS
+PHP, Perl, ASP.NET, MATLAB, Next.js, Adobe Photoshop, Ansible, Nginx
+
+EXPERIENCE
+Senior Frontend Developer, Riverstone Labs (2015-Present)
+  - Refactored legacy components into reusable ASP.NET modules
+  - Built responsive user interfaces with Perl, improving page load speed by 99%
+  - Conducted usability testing and iterated on MATLAB-based prototypes
+Web Developer, Riverstone Labs (2018-Present)
+  - Refactored legacy components into reusable ASP.NET modules
+  - Built responsive user interfaces with MATLAB, improving page load speed by 15%
+  - Collaborated with designers to implement pixel-perfect layouts using ASP.NET
+Senior Frontend Developer, Lumen Digital (2021-Present)
+  - Refactored legacy components into reusable Next.js modules
+  - Conducted usability testing and iterated on Next.js-based prototypes
+  - Collaborated with designers to implement pixel-perfect layouts using PHP
+
+EDUCATION
+Master of Business Administration, City College, 2013

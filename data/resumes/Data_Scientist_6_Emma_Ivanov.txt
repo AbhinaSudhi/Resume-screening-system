@@ -1,0 +1,18 @@
+Emma Ivanov
+Junior Data Scientist
+Email: emma.ivanov@example.com | Phone: (555) 555-8579
+
+SUMMARY
+2+ years of experience in data scientist, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Keras, Bash, TypeScript, Data Mining, Perl, JavaScript, Google Cloud Platform, Nginx
+
+EXPERIENCE
+Data Scientist, BrightPath Analytics (2022-Present)
+  - Presented findings from Keras-based analysis to senior stakeholders
+  - Collaborated with cross-functional teams to integrate Bash pipelines into production
+  - Analyzed large datasets using Perl to uncover actionable business insights
+
+EDUCATION
+Master of Business Administration, Tech Institute of Technology, 2021

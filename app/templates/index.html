@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Screening &amp; Candidate Recommendation</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #1e293b; --accent: #38bdf8;
+    --good: #4ade80; --bad: #f87171; --text: #e2e8f0; --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, var(--bg), #111827);
+    color: var(--text); min-height: 100vh; padding: 24px;
+  }
+  .wrap { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin-bottom: 2px; }
+  p.subtitle { color: var(--muted); margin-top: 0; font-size: 0.95rem; }
+  .tabs { display: flex; gap: 8px; margin: 20px 0; }
+  .tab-btn {
+    background: var(--panel); color: var(--text); border: 1px solid #334155;
+    padding: 10px 18px; border-radius: 8px; cursor: pointer; font-size: 0.9rem;
+  }
+  .tab-btn.active { background: var(--accent); color: #0f172a; font-weight: 600; border-color: var(--accent); }
+  .card { background: var(--panel); border-radius: 16px; padding: 28px; box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+  textarea, input[type=file] {
+    width: 100%; background: #0f172a; border: 1px solid #334155; border-radius: 10px;
+    color: var(--text); padding: 12px; font-size: 0.92rem; font-family: inherit;
+  }
+  textarea { min-height: 140px; resize: vertical; }
+  button.submit {
+    margin-top: 14px; background: var(--accent); color: #0f172a; border: none;
+    font-weight: 600; padding: 11px 20px; border-radius: 10px; cursor: pointer; font-size: 0.92rem;
+  }
+  button.submit:disabled { opacity: 0.6; cursor: not-allowed; }
+  .hidden { display: none; }
+  .results { margin-top: 20px; }
+  .result-card {
+    background: #0f172a; border: 1px solid #334155; border-radius: 10px;
+    padding: 14px 16px; margin-bottom: 10px;
+  }
+  .result-card .top-row { display: flex; justify-content: space-between; align-items: baseline; }
+  .result-card .name { font-weight: 600; font-size: 1.02rem; }
+  .result-card .score { font-weight: 700; color: var(--accent); }
+  .skill-tag {
+    display: inline-block; font-size: 0.76rem; padding: 2px 8px; border-radius: 12px;
+    margin: 3px 4px 0 0;
+  }
+  .skill-matched { background: rgba(74,222,128,0.15); color: var(--good); border: 1px solid var(--good); }
+  .skill-missing { background: rgba(248,113,113,0.12); color: var(--bad); border: 1px solid var(--bad); }
+  .meta { color: var(--muted); font-size: 0.8rem; margin-top: 6px; }
+  .error { color: var(--bad); margin-top: 10px; font-size: 0.9rem; }
+  .job-select { width: 100%; padding: 10px; border-radius: 8px; background: #0f172a;
+    color: var(--text); border: 1px solid #334155; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🧑‍💼 Resume Screening &amp; Candidate Recommendation</h1>
+  <p class="subtitle">NLP-based skill extraction and similarity ranking over a demo candidate pool.</p>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="tabRecruiter" onclick="switchTab('recruiter')">Find candidates for a job</button>
+    <button class="tab-btn" id="tabCandidate" onclick="switchTab('candidate')">Find jobs for my resume</button>
+  </div>
+
+  <div class="card" id="recruiterPanel">
+    <label class="meta">Pick a demo job, or paste your own description:</label>
+    <select class="job-select" id="jobPicker" onchange="fillJobDescription()">
+      <option value="">— write / paste your own —</option>
+      {% for job in jobs %}
+      <option value="{{ job.description | e }}" data-skills="{{ job.required_skills | e }}">
+        {{ job.title }} ({{ job.role_category }})
+      </option>
+      {% endfor %}
+    </select>
+    <textarea id="jdText" placeholder="Paste a job description here..."></textarea>
+    <br>
+    <button class="submit" id="rankCandidatesBtn" onclick="rankCandidates()">Rank Candidates</button>
+    <div class="error" id="recruiterError"></div>
+    <div class="results" id="recruiterResults"></div>
+  </div>
+
+  <div class="card hidden" id="candidatePanel">
+    <label class="meta">Upload a resume (.pdf, .docx, or .txt):</label>
+    <input type="file" id="resumeFile" accept=".pdf,.docx,.txt">
+    <br>
+    <button class="submit" id="rankJobsBtn" onclick="rankJobs()">Find Matching Jobs</button>
+    <div class="error" id="candidateError"></div>
+    <div class="results" id="candidateResults"></div>
+  </div>
+</div>
+
+<script>
+function switchTab(tab) {
+  document.getElementById('recruiterPanel').classList.toggle('hidden', tab !== 'recruiter');
+  document.getElementById('candidatePanel').classList.toggle('hidden', tab !== 'candidate');
+  document.getElementById('tabRecruiter').classList.toggle('active', tab === 'recruiter');
+  document.getElementById('tabCandidate').classList.toggle('active', tab === 'candidate');
+}
+
+function fillJobDescription() {
+  const sel = document.getElementById('jobPicker');
+  if (sel.value) document.getElementById('jdText').value = sel.value;
+}
+
+function skillTags(list, cls) {
+  return list.map(s => `<span class="skill-tag ${cls}">${s}</span>`).join('');
+}
+
+async function rankCandidates() {
+  const jdText = document.getElementById('jdText').value;
+  const btn = document.getElementById('rankCandidatesBtn');
+  const errorBox = document.getElementById('recruiterError');
+  const results = document.getElementById('recruiterResults');
+  errorBox.textContent = ''; results.innerHTML = '';
+  btn.disabled = true; btn.textContent = 'Ranking...';
+
+  const sel = document.getElementById('jobPicker');
+  const skillsAttr = sel.selectedOptions[0] ? sel.selectedOptions[0].dataset.skills : null;
+  const requiredSkills = skillsAttr ? skillsAttr.split(';').map(s => s.trim()) : null;
+
+  try {
+    const res = await fetch('/api/rank_candidates', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ job_description: jdText, required_skills: requiredSkills })
+    });
+    const data = await res.json();
+    if (!res.ok) { errorBox.textContent = data.error || 'Something went wrong.'; return; }
+
+    data.candidates.slice(0, 10).forEach((c, i) => {
+      results.innerHTML += `
+        <div class="result-card">
+          <div class="top-row">
+            <span class="name">${i+1}. ${c.candidate_name}</span>
+            <span class="score">${(c.composite_score*100).toFixed(1)}% match</span>
+          </div>
+          <div class="meta">${c.years_experience_stated ? c.years_experience_stated + ' yrs stated · ' : ''}${c.education_level || ''}</div>
+          <div>${skillTags(c.matched_skills, 'skill-matched')}${skillTags(c.missing_skills, 'skill-missing')}</div>
+        </div>`;
+    });
+  } catch (e) {
+    errorBox.textContent = 'Request failed. Is the server running?';
+  } finally {
+    btn.disabled = false; btn.textContent = 'Rank Candidates';
+  }
+}
+
+async function rankJobs() {
+  const fileInput = document.getElementById('resumeFile');
+  const btn = document.getElementById('rankJobsBtn');
+  const errorBox = document.getElementById('candidateError');
+  const results = document.getElementById('candidateResults');
+  errorBox.textContent = ''; results.innerHTML = '';
+
+  if (!fileInput.files.length) { errorBox.textContent = 'Please choose a resume file first.'; return; }
+
+  btn.disabled = true; btn.textContent = 'Analyzing...';
+  const formData = new FormData();
+  formData.append('resume', fileInput.files[0]);
+
+  try {
+    const res = await fetch('/api/rank_jobs', { method: 'POST', body: formData });
+    const data = await res.json();
+    if (!res.ok) { errorBox.textContent = data.error || 'Something went wrong.'; return; }
+
+    results.innerHTML += `<div class="meta">Extracted skills: ${skillTags(data.extracted_skills, 'skill-matched')}</div><br>`;
+    data.ranked_jobs.slice(0, 10).forEach((j, i) => {
+      results.innerHTML += `
+        <div class="result-card">
+          <div class="top-row">
+            <span class="name">${i+1}. ${j.job_title} <span class="meta">(${j.role_category})</span></span>
+            <span class="score">${(j.composite_score*100).toFixed(1)}% match</span>
+          </div>
+          <div>${skillTags(j.matched_skills, 'skill-matched')}${skillTags(j.missing_skills, 'skill-missing')}</div>
+        </div>`;
+    });
+  } catch (e) {
+    errorBox.textContent = 'Request failed. Is the server running?';
+  } finally {
+    btn.disabled = false; btn.textContent = 'Find Matching Jobs';
+  }
+}
+</script>
+</body>
+</html>

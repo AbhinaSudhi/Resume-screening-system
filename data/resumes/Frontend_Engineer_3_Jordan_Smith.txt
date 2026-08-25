@@ -1,0 +1,26 @@
+Jordan Smith
+UI Developer
+Email: jordan.smith@example.com | Phone: (555) 555-7882
+
+SUMMARY
+UI Developer with a track record of 9 years solving complex problems across fast-paced teams.
+
+SKILLS
+jQuery, Angular, ASP.NET, JavaScript, Spring Boot, SQL, Docker, CI/CD
+
+EXPERIENCE
+Senior Frontend Developer, Lumen Digital (2015-Present)
+  - Collaborated with designers to implement pixel-perfect layouts using Angular
+  - Refactored legacy components into reusable jQuery modules
+  - Built responsive user interfaces with jQuery, improving page load speed by 20%
+Web Developer, Riverstone Labs (2018-Present)
+  - Conducted usability testing and iterated on jQuery-based prototypes
+  - Refactored legacy components into reusable SQL modules
+  - Built responsive user interfaces with SQL, improving page load speed by 15%
+Senior Frontend Developer, BrightPath Analytics (2021-Present)
+  - Built responsive user interfaces with ASP.NET, improving page load speed by 30%
+  - Refactored legacy components into reusable JavaScript modules
+  - Conducted usability testing and iterated on ASP.NET-based prototypes
+
+EDUCATION
+Master of Science in Computer Science, National University, 2015

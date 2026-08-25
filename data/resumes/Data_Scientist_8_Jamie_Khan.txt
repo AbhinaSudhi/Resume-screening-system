@@ -1,0 +1,18 @@
+Jamie Khan
+Junior Data Scientist
+Email: jamie.khan@example.com | Phone: (555) 555-5033
+
+SUMMARY
+2+ years of experience in data scientist, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Computer Vision, R, PHP, Bash, Tableau, Scala, PostgreSQL, CI/CD
+
+EXPERIENCE
+Junior Data Scientist, Ironclad Solutions (2022-Present)
+  - Built and deployed R models to improve prediction accuracy by 10%
+  - Collaborated with cross-functional teams to integrate Tableau pipelines into production
+  - Presented findings from Scala-based analysis to senior stakeholders
+
+EDUCATION
+Master of Business Administration, State University, 2020

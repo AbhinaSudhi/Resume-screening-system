@@ -1,0 +1,18 @@
+Liam Costa
+Senior Backend Developer
+Email: liam.costa@example.com | Phone: (555) 555-4185
+
+SUMMARY
+2+ years of experience in backend engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Ruby on Rails, ASP.NET, Microsoft SQL Server, R, MySQL, Next.js, Jenkins, Google Cloud Platform, Scrum
+
+EXPERIENCE
+Senior Backend Developer, Vertex Cloud (2022-Present)
+  - Optimized Ruby on Rails database queries, reducing average latency by 10%
+  - Designed and maintained RESTful services using ASP.NET, serving 25K+ daily requests
+  - Led migration of legacy services to a MySQL-based microservices architecture
+
+EDUCATION
+Master of Business Administration, City College, 2020

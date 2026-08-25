@@ -1,0 +1,26 @@
+Kwame Brown
+Associate Product Manager
+Email: kwame.brown@example.com | Phone: (555) 555-6654
+
+SUMMARY
+7+ years of experience in product manager, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Roadmapping, Time Management, Agile, Business Development, Leadership, Kanban, Scikit-learn, Computer Vision
+
+EXPERIENCE
+Associate Product Manager, BrightPath Analytics (2017-Present)
+  - Partnered with engineering and design using Leadership to launch 40 product releases
+  - Conducted market research and Agile to inform product strategy
+  - Led cross-functional teams through Business Development ceremonies to ship features on time
+Product Owner, Vertex Cloud (2019-Present)
+  - Led cross-functional teams through Leadership ceremonies to ship features on time
+  - Partnered with engineering and design using Kanban to launch 15 product releases
+  - Defined product roadmap and prioritized features using Roadmapping methodology
+Senior Product Manager, Northbeam Inc. (2021-Present)
+  - Conducted market research and Kanban to inform product strategy
+  - Defined product roadmap and prioritized features using Leadership methodology
+  - Led cross-functional teams through Kanban ceremonies to ship features on time
+
+EDUCATION
+Master of Business Administration, Metropolitan University, 2016

@@ -1,0 +1,22 @@
+Ethan Andersen
+Product Owner
+Email: ethan.andersen@example.com | Phone: (555) 555-3529
+
+SUMMARY
+3+ years of experience in product manager, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Teamwork, PMP, Stakeholder Management, Marketing, Risk Management, Negotiation, Data Visualization, Scikit-learn
+
+EXPERIENCE
+Product Manager, Northbeam Inc. (2021-Present)
+  - Conducted market research and Negotiation to inform product strategy
+  - Partnered with engineering and design using Marketing to launch 25 product releases
+  - Led cross-functional teams through Negotiation ceremonies to ship features on time
+Product Owner, Meridian Software (2022-Present)
+  - Defined product roadmap and prioritized features using Teamwork methodology
+  - Partnered with engineering and design using Marketing to launch 10 product releases
+  - Led cross-functional teams through Risk Management ceremonies to ship features on time
+
+EDUCATION
+Master of Science in Computer Science, Tech Institute of Technology, 2020

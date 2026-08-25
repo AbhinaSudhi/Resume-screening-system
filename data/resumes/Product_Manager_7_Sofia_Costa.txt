@@ -1,0 +1,18 @@
+Sofia Costa
+Senior Product Manager
+Email: sofia.costa@example.com | Phone: (555) 555-2591
+
+SUMMARY
+Senior Product Manager with a track record of 2 years solving complex problems across fast-paced teams.
+
+SKILLS
+Negotiation, Roadmapping, Marketing, Business Development, Agile, Sales, Data Visualization, Pandas, Scala
+
+EXPERIENCE
+Associate Product Manager, Lumen Digital (2022-Present)
+  - Conducted market research and Agile to inform product strategy
+  - Defined product roadmap and prioritized features using Sales methodology
+  - Partnered with engineering and design using Sales to launch 99 product releases
+
+EDUCATION
+Master of Science in Computer Science, Tech Institute of Technology, 2020

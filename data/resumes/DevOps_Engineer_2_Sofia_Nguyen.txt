@@ -1,0 +1,18 @@
+Sofia Nguyen
+Site Reliability Engineer
+Email: sofia.nguyen@example.com | Phone: (555) 555-3129
+
+SUMMARY
+Site Reliability Engineer with a track record of 1 years solving complex problems across fast-paced teams.
+
+SKILLS
+Terraform, Kotlin, Jenkins, REST API, Azure, MATLAB, Oracle, Redis
+
+EXPERIENCE
+Site Reliability Engineer, Riverstone Labs (2023-Present)
+  - Automated deployment pipelines using Azure, cutting release time by 15%
+  - Implemented infrastructure-as-code practices using Kotlin
+  - Monitored production systems and resolved incidents using Kotlin-based tooling
+
+EDUCATION
+Bachelor of Science in Computer Science, National University, 2023

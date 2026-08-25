@@ -1,0 +1,18 @@
+Casey Smith
+DevOps Engineer
+Email: casey.smith@example.com | Phone: (555) 555-8242
+
+SUMMARY
+DevOps Engineer with a track record of 1 years solving complex problems across fast-paced teams.
+
+SKILLS
+Perl, REST API, Go, Ruby, Kotlin, GitHub Actions, MongoDB, Oracle, Roadmapping
+
+EXPERIENCE
+DevOps Engineer, Riverstone Labs (2023-Present)
+  - Automated deployment pipelines using Kotlin, cutting release time by 10%
+  - Monitored production systems and resolved incidents using GitHub Actions-based tooling
+  - Implemented infrastructure-as-code practices using Go
+
+EDUCATION
+Master of Business Administration, City College, 2021

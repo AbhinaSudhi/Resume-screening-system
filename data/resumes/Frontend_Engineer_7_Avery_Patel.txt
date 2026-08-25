@@ -1,0 +1,18 @@
+Avery Patel
+Web Developer
+Email: avery.patel@example.com | Phone: (555) 555-2229
+
+SUMMARY
+1+ years of experience in frontend engineer, passionate about building scalable, high-quality solutions.
+
+SKILLS
+Prototyping, Adobe XD, Java, Adobe Photoshop, Swift, Scala, GraphQL, Git
+
+EXPERIENCE
+Senior Frontend Developer, Northbeam Inc. (2023-Present)
+  - Built responsive user interfaces with Adobe XD, improving page load speed by 40%
+  - Refactored legacy components into reusable Adobe XD modules
+  - Conducted usability testing and iterated on Scala-based prototypes
+
+EDUCATION
+Master of Science in Data Science, Tech Institute of Technology, 2021

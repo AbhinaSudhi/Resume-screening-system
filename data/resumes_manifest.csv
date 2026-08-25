@@ -1,0 +1,41 @@
+file,name,role_category,years_experience,skills
+Data_Scientist_1_Morgan_Smith.txt,Morgan Smith,Data Scientist,7,Feature Engineering; A/B Testing; Pandas; Keras; PHP; PyTorch; CI/CD; Azure; Node.js
+Data_Scientist_2_Jamie_Lee.txt,Jamie Lee,Data Scientist,5,Bash; A/B Testing; NLTK; PyTorch; SQL; Keras; AWS; Elasticsearch
+Data_Scientist_3_Fatima_Muller.txt,Fatima Muller,Data Scientist,9,TensorFlow; Statistics; Kotlin; Tableau; SQL; Go; AWS; Serverless
+Data_Scientist_4_Ethan_Nguyen.txt,Ethan Nguyen,Data Scientist,7,Scikit-learn; NLTK; TypeScript; OpenCV; C#; Machine Learning; Linux; Serverless
+Data_Scientist_5_Kwame_Ivanov.txt,Kwame Ivanov,Data Scientist,5,PHP; Data Visualization; spaCy; Java; Predictive Modeling; C++; Serverless; Kubernetes
+Data_Scientist_6_Emma_Ivanov.txt,Emma Ivanov,Data Scientist,2,Keras; Bash; TypeScript; Data Mining; Perl; JavaScript; Google Cloud Platform; Nginx
+Data_Scientist_7_Taylor_Okafor.txt,Taylor Okafor,Data Scientist,2,Computer Vision; SQL; PHP; Machine Learning; PyTorch; Feature Engineering; Oracle; Azure
+Data_Scientist_8_Jamie_Khan.txt,Jamie Khan,Data Scientist,2,Computer Vision; R; PHP; Bash; Tableau; Scala; PostgreSQL; CI/CD
+Backend_Engineer_1_Kwame_Johnson.txt,Kwame Johnson,Backend Engineer,5,FastAPI; Microsoft SQL Server; Oracle; SQLite; PostgreSQL; Angular; Ansible; CI/CD
+Backend_Engineer_2_Noah_Andersen.txt,Noah Andersen,Backend Engineer,2,DynamoDB; MariaDB; PostgreSQL; Python; Redis; React; Docker; Kubernetes; Next.js
+Backend_Engineer_3_Liam_Nguyen.txt,Liam Nguyen,Backend Engineer,1,Python; Vue.js; Rust; Elasticsearch; Perl; PHP; GraphQL; REST API
+Backend_Engineer_4_Avery_Patel.txt,Avery Patel,Backend Engineer,2,Redis; FastAPI; DynamoDB; Ruby; Scala; PHP; Jenkins; REST API; Stakeholder Management
+Backend_Engineer_5_Alex_Chen.txt,Alex Chen,Backend Engineer,2,Vue.js; SQL; C++; Microsoft SQL Server; Node.js; MySQL; Microservices; GitHub Actions
+Backend_Engineer_6_Ananya_Chen.txt,Ananya Chen,Backend Engineer,4,JavaScript; Spring Boot; Python; PostgreSQL; MongoDB; Kotlin; Linux; REST API; Roadmapping
+Backend_Engineer_7_Liam_Costa.txt,Liam Costa,Backend Engineer,2,Ruby on Rails; ASP.NET; Microsoft SQL Server; R; MySQL; Next.js; Jenkins; Google Cloud Platform; Scrum
+Backend_Engineer_8_Sofia_Sato.txt,Sofia Sato,Backend Engineer,7,Scala; Ruby; MariaDB; Python; C; Spring Boot; Terraform; Jenkins
+Frontend_Engineer_1_Taylor_Garcia.txt,Taylor Garcia,Frontend Engineer,5,Java; Swift; ASP.NET; Python; Express.js; R; REST API; GitHub Actions
+Frontend_Engineer_2_Emma_Smith.txt,Emma Smith,Frontend Engineer,4,Rust; Kotlin; Ruby on Rails; Perl; Spring Boot; Adobe Illustrator; AWS; Microservices
+Frontend_Engineer_3_Jordan_Smith.txt,Jordan Smith,Frontend Engineer,9,jQuery; Angular; ASP.NET; JavaScript; Spring Boot; SQL; Docker; CI/CD
+Frontend_Engineer_4_Emma_Patel.txt,Emma Patel,Frontend Engineer,9,PHP; Perl; ASP.NET; MATLAB; Next.js; Adobe Photoshop; Ansible; Nginx
+Frontend_Engineer_5_Emma_Sato.txt,Emma Sato,Frontend Engineer,7,Angular; Django; C#; Java; Kotlin; JavaScript; Git; Linux
+Frontend_Engineer_6_Ethan_Khan.txt,Ethan Khan,Frontend Engineer,1,Adobe XD; Bash; Flask; React; Sketch; C#; Nginx; Serverless
+Frontend_Engineer_7_Avery_Patel.txt,Avery Patel,Frontend Engineer,1,Prototyping; Adobe XD; Java; Adobe Photoshop; Swift; Scala; GraphQL; Git
+Frontend_Engineer_8_Alex_Ivanov.txt,Alex Ivanov,Frontend Engineer,2,Prototyping; SQL; C#; Vue.js; Java; Adobe XD; Git; GraphQL; SQLite
+Product_Manager_1_Morgan_Okafor.txt,Morgan Okafor,Product Manager,4,Marketing; Communication; Budgeting; Critical Thinking; Time Management; Problem Solving; A/B Testing; Natural Language Processing
+Product_Manager_2_Fatima_Patel.txt,Fatima Patel,Product Manager,3,PMP; Leadership; Marketing; Problem Solving; Roadmapping; Sales; Data Visualization; XGBoost; Django
+Product_Manager_3_Kwame_Brown.txt,Kwame Brown,Product Manager,7,Roadmapping; Time Management; Agile; Business Development; Leadership; Kanban; Scikit-learn; Computer Vision
+Product_Manager_4_Ethan_Andersen.txt,Ethan Andersen,Product Manager,3,Teamwork; PMP; Stakeholder Management; Marketing; Risk Management; Negotiation; Data Visualization; Scikit-learn
+Product_Manager_5_Emma_Nguyen.txt,Emma Nguyen,Product Manager,1,Public Speaking; Marketing; Communication; Customer Service; Kanban; PMP; Power BI; XGBoost
+Product_Manager_6_Wei_Smith.txt,Wei Smith,Product Manager,7,PMP; Excel; Scrum; Roadmapping; Six Sigma; Accounting; Statistics; TensorFlow; Adobe Illustrator
+Product_Manager_7_Sofia_Costa.txt,Sofia Costa,Product Manager,2,Negotiation; Roadmapping; Marketing; Business Development; Agile; Sales; Data Visualization; Pandas; Scala
+Product_Manager_8_Jordan_Khan.txt,Jordan Khan,Product Manager,7,Scrum; Negotiation; Six Sigma; Financial Analysis; Project Management; Kanban; NumPy; OpenCV
+DevOps_Engineer_1_Diego_Patel.txt,Diego Patel,DevOps Engineer,9,R; Azure; TypeScript; GraphQL; Kubernetes; Perl; DynamoDB; SQLite
+DevOps_Engineer_2_Sofia_Nguyen.txt,Sofia Nguyen,DevOps Engineer,1,Terraform; Kotlin; Jenkins; REST API; Azure; MATLAB; Oracle; Redis
+DevOps_Engineer_3_Priya_Kim.txt,Priya Kim,DevOps Engineer,5,Azure; Ansible; AWS; C#; Nginx; Java; Oracle; MySQL; C++
+DevOps_Engineer_4_Kwame_Garcia.txt,Kwame Garcia,DevOps Engineer,3,Ansible; Python; TypeScript; Go; Java; GraphQL; Elasticsearch; MariaDB
+DevOps_Engineer_5_Casey_Andersen.txt,Casey Andersen,DevOps Engineer,9,Bash; C++; Terraform; Ruby; C#; PHP; Microsoft SQL Server; Cassandra
+DevOps_Engineer_6_Casey_Smith.txt,Casey Smith,DevOps Engineer,1,Perl; REST API; Go; Ruby; Kotlin; GitHub Actions; MongoDB; Oracle; Roadmapping
+DevOps_Engineer_7_Priya_Chen.txt,Priya Chen,DevOps Engineer,4,C#; PHP; Terraform; Java; MATLAB; Serverless; Microsoft SQL Server; SQLite; Figma
+DevOps_Engineer_8_Taylor_Rossi.txt,Taylor Rossi,DevOps Engineer,4,Rust; Ruby; Java; Terraform; Bash; AWS; Oracle; MongoDB

@@ -1,0 +1,26 @@
+Sofia Sato
+API Engineer
+Email: sofia.sato@example.com | Phone: (555) 555-6238
+
+SUMMARY
+Results-driven API Engineer with 7 years of experience delivering impactful projects.
+
+SKILLS
+Scala, Ruby, MariaDB, Python, C, Spring Boot, Terraform, Jenkins
+
+EXPERIENCE
+API Engineer, Ironclad Solutions (2017-Present)
+  - Designed and maintained RESTful services using Scala, serving 25K+ daily requests
+  - Led migration of legacy services to a Ruby-based microservices architecture
+  - Wrote unit and integration tests to maintain 40%+ code coverage using Python
+Senior Backend Developer, Ironclad Solutions (2019-Present)
+  - Wrote unit and integration tests to maintain 25%+ code coverage using C
+  - Led migration of legacy services to a Ruby-based microservices architecture
+  - Optimized Python database queries, reducing average latency by 25%
+Software Engineer, Lumen Digital (2021-Present)
+  - Led migration of legacy services to a Spring Boot-based microservices architecture
+  - Wrote unit and integration tests to maintain 25%+ code coverage using MariaDB
+  - Optimized Scala database queries, reducing average latency by 40%
+
+EDUCATION
+Master of Science in Data Science, National University, 2016

@@ -1,0 +1,18 @@
+Taylor Okafor
+Data Scientist
+Email: taylor.okafor@example.com | Phone: (555) 555-8973
+
+SUMMARY
+Results-driven Data Scientist with 2 years of experience delivering impactful projects.
+
+SKILLS
+Computer Vision, SQL, PHP, Machine Learning, PyTorch, Feature Engineering, Oracle, Azure
+
+EXPERIENCE
+ML Engineer, Vertex Cloud (2022-Present)
+  - Built and deployed Computer Vision models to improve prediction accuracy by 25%
+  - Presented findings from PHP-based analysis to senior stakeholders
+  - Analyzed large datasets using Machine Learning to uncover actionable business insights
+
+EDUCATION
+Master of Science in Computer Science, Metropolitan University, 2020

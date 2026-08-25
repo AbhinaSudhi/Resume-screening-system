@@ -1,0 +1,26 @@
+Emma Sato
+Web Developer
+Email: emma.sato@example.com | Phone: (555) 555-1745
+
+SUMMARY
+Web Developer with a track record of 7 years solving complex problems across fast-paced teams.
+
+SKILLS
+Angular, Django, C#, Java, Kotlin, JavaScript, Git, Linux
+
+EXPERIENCE
+Senior Frontend Developer, Ironclad Solutions (2017-Present)
+  - Conducted usability testing and iterated on C#-based prototypes
+  - Refactored legacy components into reusable Java modules
+  - Collaborated with designers to implement pixel-perfect layouts using C#
+Frontend Engineer, Vertex Cloud (2019-Present)
+  - Collaborated with designers to implement pixel-perfect layouts using JavaScript
+  - Conducted usability testing and iterated on JavaScript-based prototypes
+  - Built responsive user interfaces with Django, improving page load speed by 15%
+Senior Frontend Developer, Pixel Forge (2021-Present)
+  - Refactored legacy components into reusable C# modules
+  - Built responsive user interfaces with C#, improving page load speed by 15%
+  - Conducted usability testing and iterated on C#-based prototypes
+
+EDUCATION
+Bachelor of Science in Information Technology, Tech Institute of Technology, 2016

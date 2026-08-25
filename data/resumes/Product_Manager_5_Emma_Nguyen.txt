@@ -1,0 +1,18 @@
+Emma Nguyen
+Senior Product Manager
+Email: emma.nguyen@example.com | Phone: (555) 555-3725
+
+SUMMARY
+Senior Product Manager with a track record of 1 years solving complex problems across fast-paced teams.
+
+SKILLS
+Public Speaking, Marketing, Communication, Customer Service, Kanban, PMP, Power BI, XGBoost
+
+EXPERIENCE
+Product Manager, Pixel Forge (2023-Present)
+  - Defined product roadmap and prioritized features using Marketing methodology
+  - Partnered with engineering and design using Public Speaking to launch 25 product releases
+  - Led cross-functional teams through Public Speaking ceremonies to ship features on time
+
+EDUCATION
+Master of Science in Computer Science, State University, 2022

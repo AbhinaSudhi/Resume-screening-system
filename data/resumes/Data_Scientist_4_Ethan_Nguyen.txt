@@ -1,0 +1,26 @@
+Ethan Nguyen
+Senior Data Scientist
+Email: ethan.nguyen@example.com | Phone: (555) 555-5342
+
+SUMMARY
+Senior Data Scientist with a track record of 7 years solving complex problems across fast-paced teams.
+
+SKILLS
+Scikit-learn, NLTK, TypeScript, OpenCV, C#, Machine Learning, Linux, Serverless
+
+EXPERIENCE
+Junior Data Scientist, Ironclad Solutions (2017-Present)
+  - Built and deployed Machine Learning models to improve prediction accuracy by 30%
+  - Collaborated with cross-functional teams to integrate C# pipelines into production
+  - Analyzed large datasets using NLTK to uncover actionable business insights
+Data Scientist, Meridian Software (2019-Present)
+  - Collaborated with cross-functional teams to integrate Scikit-learn pipelines into production
+  - Analyzed large datasets using TypeScript to uncover actionable business insights
+  - Built and deployed Scikit-learn models to improve prediction accuracy by 15%
+Data Scientist, Riverstone Labs (2021-Present)
+  - Built and deployed Scikit-learn models to improve prediction accuracy by 99%
+  - Collaborated with cross-functional teams to integrate C# pipelines into production
+  - Analyzed large datasets using NLTK to uncover actionable business insights
+
+EDUCATION
+Master of Business Administration, Metropolitan University, 2017

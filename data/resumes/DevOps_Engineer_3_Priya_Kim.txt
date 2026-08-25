@@ -1,0 +1,22 @@
+Priya Kim
+DevOps Engineer
+Email: priya.kim@example.com | Phone: (555) 555-2323
+
+SUMMARY
+Results-driven DevOps Engineer with 5 years of experience delivering impactful projects.
+
+SKILLS
+Azure, Ansible, AWS, C#, Nginx, Java, Oracle, MySQL, C++
+
+EXPERIENCE
+DevOps Engineer, Northbeam Inc. (2019-Present)
+  - Automated deployment pipelines using AWS, cutting release time by 30%
+  - Managed containerized workloads on Nginx, improving system uptime to 10.9%
+  - Implemented infrastructure-as-code practices using C#
+DevOps Engineer, Vertex Cloud (2021-Present)
+  - Implemented infrastructure-as-code practices using Azure
+  - Managed containerized workloads on C#, improving system uptime to 25.9%
+  - Automated deployment pipelines using Java, cutting release time by 10%
+
+EDUCATION
+Master of Science in Computer Science, City College, 2019

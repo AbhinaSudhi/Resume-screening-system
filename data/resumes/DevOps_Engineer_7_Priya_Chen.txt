@@ -1,0 +1,22 @@
+Priya Chen
+DevOps Engineer
+Email: priya.chen@example.com | Phone: (555) 555-1307
+
+SUMMARY
+Results-driven DevOps Engineer with 4 years of experience delivering impactful projects.
+
+SKILLS
+C#, PHP, Terraform, Java, MATLAB, Serverless, Microsoft SQL Server, SQLite, Figma
+
+EXPERIENCE
+Site Reliability Engineer, Nova Systems (2020-Present)
+  - Implemented infrastructure-as-code practices using Terraform
+  - Automated deployment pipelines using Terraform, cutting release time by 10%
+  - Monitored production systems and resolved incidents using C#-based tooling
+Site Reliability Engineer, Northbeam Inc. (2022-Present)
+  - Managed containerized workloads on MATLAB, improving system uptime to 30.9%
+  - Monitored production systems and resolved incidents using Serverless-based tooling
+  - Automated deployment pipelines using Terraform, cutting release time by 10%
+
+EDUCATION
+Master of Science in Computer Science, State University, 2019
